@@ -1,5 +1,13 @@
 {
   "shows": {
+    "PRHN|259273|20261217|GOLD + 3D GlassL": {
+      "venue": "Prasads Multiplex: Hyderabad",
+      "time": "08:00 AM",
+      "date": "20261217",
+      "cat": "GOLD + 3D GlassL",
+      "price": "400.00",
+      "status": "0"
+    },
     "ALUC|7007|20261217|3D PLATINUM": {
       "venue": "ALLU Cinemas: Kokapet",
       "time": "10:00 AM",
@@ -91,6 +99,11 @@
     "20261223": "AVAILABLE"
   },
   "venues": {
+    "PRHN": {
+      "name": "Prasads Multiplex: Hyderabad",
+      "show_count": 1,
+      "has_available": false
+    },
     "ALUC": {
       "name": "ALLU Cinemas: Kokapet",
       "show_count": 5,
